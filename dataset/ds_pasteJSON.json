@@ -1,0 +1,19 @@
+{
+	"name": "ds_pasteJSON",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_blobstrg",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"container": "synapse"
+			}
+		},
+		"schema": {}
+	},
+	"type": "Microsoft.Synapse/workspaces/datasets"
+}

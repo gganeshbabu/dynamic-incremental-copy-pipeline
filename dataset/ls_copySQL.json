@@ -1,0 +1,17 @@
+{
+	"name": "ls_copySQL",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_sql",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "tsvfile"
+		}
+	},
+	"type": "Microsoft.Synapse/workspaces/datasets"
+}

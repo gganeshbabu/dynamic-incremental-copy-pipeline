@@ -1,0 +1,18 @@
+{
+	"name": "ds_copytoBlob",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_blobstrg",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"container": "synapse"
+			}
+		}
+	},
+	"type": "Microsoft.Synapse/workspaces/datasets"
+}

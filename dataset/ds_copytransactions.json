@@ -1,0 +1,45 @@
+{
+	"name": "ds_copytransactions",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_mtbloblanding",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"containeer": {
+				"type": "String"
+			},
+			"folderpath": {
+				"type": "String"
+			},
+			"filename": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": {
+					"value": "@dataset().filename",
+					"type": "Expression"
+				},
+				"folderPath": {
+					"value": "@dataset().folderpath",
+					"type": "Expression"
+				},
+				"container": {
+					"value": "@dataset().containeer",
+					"type": "Expression"
+				}
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.Synapse/workspaces/datasets"
+}
