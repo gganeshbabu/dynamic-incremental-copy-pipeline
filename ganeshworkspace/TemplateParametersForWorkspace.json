@@ -30,7 +30,7 @@
 			"value": "https://testdatalakegen2strg.dfs.core.windows.net/"
 		},
 		"RestService1_properties_typeProperties_url": {
-			"value": "https://jsonplaceholder.typicode.com/posts"
+			"value": "https://jsonplaceholder.typicode.com/"
 		},
 		"ganeshworkspace-WorkspaceDefaultStorage_properties_typeProperties_url": {
 			"value": "https://testdatalakegen2strg.dfs.core.windows.net"
