@@ -356,44 +356,7 @@
 												"fileExtension": ".txt"
 											}
 										},
-										"enableStaging": false,
-										"translator": {
-											"type": "TabularTranslator",
-											"mappings": [
-												{
-													"source": {
-														"path": "$['userId']"
-													},
-													"sink": {
-														"name": "userId"
-													}
-												},
-												{
-													"source": {
-														"path": "$['id']"
-													},
-													"sink": {
-														"name": "id"
-													}
-												},
-												{
-													"source": {
-														"path": "$['title']"
-													},
-													"sink": {
-														"name": "title"
-													}
-												},
-												{
-													"source": {
-														"path": "$['body']"
-													},
-													"sink": {
-														"name": "body"
-													}
-												}
-											]
-										}
+										"enableStaging": false
 									},
 									"inputs": [
 										{
