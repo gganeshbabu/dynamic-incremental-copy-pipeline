@@ -1,0 +1,60 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"workspaceName": {
+			"value": "ganeshworkspace"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"ganeshworkspace-WorkspaceDefaultSqlServer_connectionString": {
+			"value": "Integrated Security=False;Encrypt=True;Connection Timeout=30;Data Source=tcp:ganeshworkspace.sql.azuresynapse.net,1433;Initial Catalog=@{linkedService().DBName}"
+		},
+		"ls_blobstrg_connectionString": {
+			"value": ""
+		},
+		"ls_mtbdb_password": {
+			"value": ""
+		},
+		"ls_mtbloblanding_connectionString": {
+			"value": ""
+		},
+		"ls_mtdatalakegen2_accountKey": {
+			"value": ""
+		},
+		"ls_sql_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://testdatalakegen2strg.dfs.core.windows.net/"
+		},
+		"RestService1_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/posts"
+		},
+		"ganeshworkspace-WorkspaceDefaultStorage_properties_typeProperties_url": {
+			"value": "https://testdatalakegen2strg.dfs.core.windows.net"
+		},
+		"ls_mtbdb_properties_typeProperties_server": {
+			"value": "ganeshncpl.database.windows.net"
+		},
+		"ls_mtbdb_properties_typeProperties_database": {
+			"value": "mtb_bankdb"
+		},
+		"ls_mtbdb_properties_typeProperties_userName": {
+			"value": "admin01"
+		},
+		"ls_mtdatalakegen2_properties_typeProperties_url": {
+			"value": "https://mtdatalakegen2.dfs.core.windows.net/"
+		},
+		"ls_sql_properties_typeProperties_server": {
+			"value": "ganeshncpl.database.windows.net"
+		},
+		"ls_sql_properties_typeProperties_database": {
+			"value": "ncpl44"
+		},
+		"ls_sql_properties_typeProperties_userName": {
+			"value": "admin01"
+		}
+	}
+}
