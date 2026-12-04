@@ -512,7 +512,7 @@
 										"source": {
 											"type": "AzureSqlSource",
 											"sqlReaderQuery": {
-												"value": "SELECT *\nFROM   @{item().tableName}\nWHERE  @{item().incCol} > @{item().LLV};",
+												"value": "SELECT *\nFROM   @{item().tableName}\nWHERE  @{item().incCol} > '@{item().LLV}';",
 												"type": "Expression"
 											},
 											"queryTimeout": "02:00:00",
@@ -2141,6 +2141,7 @@
 						"frequency": "Minute",
 						"interval": 1,
 						"startTime": "2026-12-04T00:06:00",
+						"endTime": "2026-12-04T15:45:09",
 						"timeZone": "Eastern Standard Time"
 					}
 				}
