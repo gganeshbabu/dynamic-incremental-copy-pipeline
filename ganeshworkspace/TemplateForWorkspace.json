@@ -473,7 +473,7 @@
 										"source": {
 											"type": "AzureSqlSource",
 											"sqlReaderQuery": {
-												"value": "SELECT MAX(@{item().incCol}) AS max_value\nFROM   @{item().tableName}\nWHERE  @{item().incCol} > @{item().LLV};",
+												"value": "SELECT MAX(@{item().incCol}) AS max_value\nFROM   @{item().tableName}\n",
 												"type": "Expression"
 											},
 											"queryTimeout": "02:00:00",
