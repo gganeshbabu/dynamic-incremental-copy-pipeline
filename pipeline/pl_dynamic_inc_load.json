@@ -232,7 +232,7 @@
 									},
 									"EndDate": {
 										"value": {
-											"value": "@activity('Copy data').ExecutionEnd",
+											"value": "@activity('Copy data').ExecutionEndTime",
 											"type": "Expression"
 										},
 										"type": "DateTime"
@@ -250,7 +250,7 @@
 									},
 									"StartDate": {
 										"value": {
-											"value": "@activity('Copy data').ExecutionStart",
+											"value": "@activity('Copy data').ExecutionStartTime",
 											"type": "Expression"
 										},
 										"type": "DateTime"
