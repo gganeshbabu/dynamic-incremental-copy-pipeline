@@ -204,8 +204,6 @@
 						{
 							"name": "log_success",
 							"type": "SqlServerStoredProcedure",
-							"state": "Inactive",
-							"onInactiveMarkAs": "Succeeded",
 							"dependsOn": [
 								{
 									"activity": "Copy data",
@@ -234,7 +232,7 @@
 									},
 									"EndDate": {
 										"value": {
-											"value": "@activity('Copy data').ExecutionEndDateTime",
+											"value": "@activity('Copy data').ExecutionEnd",
 											"type": "Expression"
 										},
 										"type": "DateTime"
@@ -252,7 +250,7 @@
 									},
 									"StartDate": {
 										"value": {
-											"value": "@activity('Copy data').ExecutionStartDate",
+											"value": "@activity('Copy data').ExecutionStart",
 											"type": "Expression"
 										},
 										"type": "DateTime"
@@ -278,8 +276,6 @@
 						{
 							"name": "log_falied",
 							"type": "SqlServerStoredProcedure",
-							"state": "Inactive",
-							"onInactiveMarkAs": "Succeeded",
 							"dependsOn": [
 								{
 									"activity": "Copy data",
