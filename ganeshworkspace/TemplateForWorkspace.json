@@ -2134,15 +2134,10 @@
 				"type": "ScheduleTrigger",
 				"typeProperties": {
 					"recurrence": {
-						"frequency": "Week",
+						"frequency": "Minute",
 						"interval": 1,
-						"startTime": "2026-12-04T00:01:00",
-						"timeZone": "Eastern Standard Time",
-						"schedule": {
-							"weekDays": [
-								"Friday"
-							]
-						}
+						"startTime": "2026-12-04T00:06:00",
+						"timeZone": "Eastern Standard Time"
 					}
 				}
 			},
