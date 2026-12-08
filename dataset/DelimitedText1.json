@@ -2,31 +2,17 @@
 	"name": "DelimitedText1",
 	"properties": {
 		"linkedServiceName": {
-			"referenceName": "ls_blobstrg",
+			"referenceName": "AzureDataLakeStorage2",
 			"type": "LinkedServiceReference"
-		},
-		"parameters": {
-			"folderName": {
-				"type": "string"
-			},
-			"fileName": {
-				"type": "string"
-			}
 		},
 		"annotations": [],
 		"type": "DelimitedText",
 		"typeProperties": {
 			"location": {
-				"type": "AzureBlobStorageLocation",
-				"fileName": {
-					"value": "@dataset().fileName",
-					"type": "Expression"
-				},
-				"folderPath": {
-					"value": "@dataset().folderName",
-					"type": "Expression"
-				},
-				"container": "newbatch"
+				"type": "AzureBlobFSLocation",
+				"fileName": "success.csv",
+				"folderPath": "logging/success",
+				"fileSystem": "sql"
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",
