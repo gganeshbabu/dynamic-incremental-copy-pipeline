@@ -1317,7 +1317,7 @@
 			"apiVersion": "2019-06-01-preview",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "AzureDataLakeStorage2",
+					"referenceName": "AzureDataLakeStorage1",
 					"type": "LinkedServiceReference"
 				},
 				"annotations": [],
@@ -1337,7 +1337,7 @@
 				"schema": []
 			},
 			"dependsOn": [
-				"[concat(variables('workspaceId'), '/linkedServices/AzureDataLakeStorage2')]"
+				"[concat(variables('workspaceId'), '/linkedServices/AzureDataLakeStorage1')]"
 			]
 		},
 		{
@@ -1476,14 +1476,17 @@
 			"apiVersion": "2019-06-01-preview",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "ls_mtdatalakegen2",
+					"referenceName": "AzureDataLakeStorage2",
 					"type": "LinkedServiceReference"
 				},
 				"annotations": [],
 				"type": "DelimitedText",
 				"typeProperties": {
 					"location": {
-						"type": "AzureBlobFSLocation"
+						"type": "AzureBlobFSLocation",
+						"fileName": "failed.csv",
+						"folderPath": "logging/failed",
+						"fileSystem": "sql"
 					},
 					"columnDelimiter": ",",
 					"escapeChar": "\\",
@@ -1493,7 +1496,7 @@
 				"schema": []
 			},
 			"dependsOn": [
-				"[concat(variables('workspaceId'), '/linkedServices/ls_mtdatalakegen2')]"
+				"[concat(variables('workspaceId'), '/linkedServices/AzureDataLakeStorage2')]"
 			]
 		},
 		{
@@ -2263,7 +2266,7 @@
 					"sinks": [
 						{
 							"dataset": {
-								"referenceName": "DelimitedText1",
+								"referenceName": "ds_copyaccounts",
 								"type": "DatasetReference"
 							},
 							"name": "sink1"
@@ -2320,6 +2323,7 @@
 			},
 			"dependsOn": [
 				"[concat(variables('workspaceId'), '/linkedServices/ls_sql')]",
+				"[concat(variables('workspaceId'), '/datasets/ds_copyaccounts')]",
 				"[concat(variables('workspaceId'), '/datasets/DelimitedText1')]"
 			]
 		},
