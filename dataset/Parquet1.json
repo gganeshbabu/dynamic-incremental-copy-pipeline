@@ -10,7 +10,7 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": "part-00000-5476b7be-e16a-4201-9935-acc33932a716-c000.snappy.parquet",
+				"fileName": "part-00000-88ce6c06-d13a-44ec-a36b-2aaedc1a0aec-c000.snappy.parquet",
 				"folderPath": "transactions",
 				"fileSystem": "sql"
 			},
