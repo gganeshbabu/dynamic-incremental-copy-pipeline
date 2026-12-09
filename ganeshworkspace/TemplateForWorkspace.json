@@ -215,7 +215,7 @@
 								"formatSettings": {
 									"type": "DelimitedTextWriteSettings",
 									"quoteAllText": true,
-									"fileExtension": ".txt"
+									"fileExtension": ".csv"
 								}
 							},
 							"enableStaging": false,
@@ -1441,8 +1441,8 @@
 				"typeProperties": {
 					"location": {
 						"type": "AzureBlobFSLocation",
-						"fileName": "success.csv",
-						"folderPath": "logging/success",
+						"fileName": "*",
+						"folderPath": "transactions",
 						"fileSystem": "sql"
 					},
 					"columnDelimiter": ",",
